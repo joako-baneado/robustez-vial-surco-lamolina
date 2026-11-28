@@ -1,0 +1,4 @@
+﻿distrito,area_km2,nodos,aristas,intersecciones,densidad_intersecciones_km2,longitud_total_km,densidad_vial_km_km2,grado_medio_k,pct_dead_ends,circuity_promedio
+Santiago de Surco,34.52,3893,9064,3497,101.32,507.99,14.72,4.66,10.17,1.04
+La Molina,48.82,2641,6123,2206,45.19,334.09,6.84,4.64,16.47,1.04
+Red Conjunta (Surco + La Molina),83.33,6599,15375,5765,69.18,857.66,10.29,4.66,12.64,1.04

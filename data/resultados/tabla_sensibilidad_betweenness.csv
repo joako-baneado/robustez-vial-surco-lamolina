@@ -1,0 +1,7 @@
+area_id,area,muestra_comparada,spearman_vs_k300,top20_comun_pct
+conjunta,Surco y La Molina,k150_seed42,0.9704,55.0
+conjunta,Surco y La Molina,k150_seed73,0.915,70.0
+surco,Santiago de Surco,k150_seed42,0.9802,90.0
+surco,Santiago de Surco,k150_seed73,0.9326,85.0
+molina,La Molina,k150_seed42,0.9854,80.0
+molina,La Molina,k150_seed73,0.961,80.0

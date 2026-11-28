@@ -1,0 +1,10 @@
+area_id,area,ranking,q_solicitado,E_rel,Ss_pct
+conjunta,Surco y La Molina,k150_seed42,0.05,0.4779,36.81
+conjunta,Surco y La Molina,k150_seed73,0.05,0.4674,36.34
+conjunta,Surco y La Molina,k300_seed42,0.05,0.4573,35.5
+surco,Santiago de Surco,k150_seed42,0.05,0.4269,22.09
+surco,Santiago de Surco,k150_seed73,0.05,0.5368,51.18
+surco,Santiago de Surco,k300_seed42,0.05,0.5215,45.14
+molina,La Molina,k150_seed42,0.05,0.582,27.81
+molina,La Molina,k150_seed73,0.05,0.5759,27.81
+molina,La Molina,k300_seed42,0.05,0.5821,27.81

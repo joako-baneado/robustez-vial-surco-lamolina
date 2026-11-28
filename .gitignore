@@ -1,0 +1,16 @@
+# Entornos y caché de Python / Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+cache/
+
+# Archivos temporales y multimedia pesados
+*.mp4
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

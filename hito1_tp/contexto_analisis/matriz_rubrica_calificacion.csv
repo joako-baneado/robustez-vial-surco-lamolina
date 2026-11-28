@@ -1,0 +1,7 @@
+﻿criterio,peso_pct,puntaje_max,puntaje_obtenido,estado,observaciones_clave
+1. Construcción y calidad del dato,15,3.0,3.0,Excelente,"Área pertinente (Surco/Molina), >6500 nodos, EPSG:32718 métrico, auditoría OSM con 61.8% nulos en maxspeed y length como impedancia"
+2. Rigor en el análisis de red,30,6.0,5.8,Sobresaliente,"WCC/SCC, 935 articulaciones, 1016 puentes, betweenness k=150 seed=42, normalización por km2"
+3. Visualización y cartografía,15,3.0,2.5,Bueno,"Mapa 14x14 con colorbar plasma, hospitales y comisarías. Observación menor: falta barra de escala y norte"
+4. Interpretación y explicabilidad,20,4.0,4.0,Excelente,"Conexión con modelos ER/WS/BA, redes espaciales planares, grado acotado, prudencia interpretativa sin aforos en vivo"
+5. Reproducibilidad y código,10,2.0,2.0,Excelente,"Notebook ejecutable de principio a fin, GraphML de respaldo, requirements.txt"
+6. Comunicación (exposición y video),10,2.0,1.9,Sobresaliente,"12 diapositivas estructuradas (Red_vial_Surco_La_Molina.pdf), guión de 8:30 min para 3 personas"

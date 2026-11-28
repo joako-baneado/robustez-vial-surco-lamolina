@@ -1,0 +1,28 @@
+area_id,area,variante,q_solicitado,q_efectivo_pct,E_rel,A_P_pct
+conjunta,Surco y La Molina,core,0.0,0.0,1.0,100.0
+conjunta,Surco y La Molina,buffer_1000m,0.0,0.0,1.0,100.0
+conjunta,Surco y La Molina,od_independent,0.0,0.0,1.0,100.0
+conjunta,Surco y La Molina,core,0.05,4.99,0.4573,26.76
+conjunta,Surco y La Molina,buffer_1000m,0.05,4.99,0.5756,58.72
+conjunta,Surco y La Molina,od_independent,0.05,4.99,0.4632,24.72
+conjunta,Surco y La Molina,core,0.1,9.99,0.246,6.32
+conjunta,Surco y La Molina,buffer_1000m,0.1,9.99,0.3471,27.86
+conjunta,Surco y La Molina,od_independent,0.1,9.99,0.2713,8.49
+surco,Santiago de Surco,core,0.0,0.0,1.0,100.0
+surco,Santiago de Surco,buffer_1000m,0.0,0.0,1.0,100.0
+surco,Santiago de Surco,od_independent,0.0,0.0,1.0,100.0
+surco,Santiago de Surco,core,0.05,4.98,0.5215,40.12
+surco,Santiago de Surco,buffer_1000m,0.05,4.98,0.686,90.73
+surco,Santiago de Surco,od_independent,0.05,4.98,0.6166,46.67
+surco,Santiago de Surco,core,0.1,9.99,0.2885,10.28
+surco,Santiago de Surco,buffer_1000m,0.1,9.99,0.4,46.91
+surco,Santiago de Surco,od_independent,0.1,9.99,0.3401,9.69
+molina,La Molina,core,0.0,0.0,1.0,100.0
+molina,La Molina,buffer_1000m,0.0,0.0,1.0,100.0
+molina,La Molina,od_independent,0.0,0.0,1.0,100.0
+molina,La Molina,core,0.05,4.99,0.5821,23.21
+molina,La Molina,buffer_1000m,0.05,4.99,0.6244,36.54
+molina,La Molina,od_independent,0.05,4.99,0.4833,20.45
+molina,La Molina,core,0.1,9.99,0.3938,13.39
+molina,La Molina,buffer_1000m,0.1,9.99,0.4051,17.32
+molina,La Molina,od_independent,0.1,9.99,0.353,15.07

@@ -1,0 +1,7 @@
+area_id,area,retiro,media_R_E,min_R_E,max_R_E,valores_por_semilla
+conjunta,Surco y La Molina,Intermediacion,0.1838,0.1519,0.2249,2026:0.1823; 2027:0.1759; 2028:0.2249; 2029:0.1519
+conjunta,Surco y La Molina,Grado,0.1635,0.1415,0.2091,2026:0.1593; 2027:0.1415; 2028:0.2091; 2029:0.1442
+surco,Santiago de Surco,Intermediacion,0.2106,0.1845,0.2514,2026:0.2146; 2027:0.2514; 2028:0.1845; 2029:0.1918
+surco,Santiago de Surco,Grado,0.1641,0.1337,0.2213,2026:0.1456; 2027:0.2213; 2028:0.1337; 2029:0.1558
+molina,La Molina,Intermediacion,0.2367,0.2112,0.2566,2026:0.2389; 2027:0.2112; 2028:0.2402; 2029:0.2566
+molina,La Molina,Grado,0.177,0.1564,0.1912,2026:0.1564; 2027:0.1790; 2028:0.1814; 2029:0.1912

@@ -1,0 +1,13 @@
+﻿diapositiva,titulo,integrante,tiempo_segundos,tiempo_acumulado,metricas_clave,guion_verbal_sintesis
+1,Portada,Persona 1,35,0:35,"Surco y La Molina, Tema 3, Complex Networks 2026-2","Presentación del equipo, contexto interdistrital y logro del Hito 1"
+2,Los resultados revelan fragilidad local,Persona 1,40,1:15,"935 articulaciones, 2.24x densidad, 2 de 29 POIs",Resumen ejecutivo con los 3 big numbers de fragilidad local
+3,"Una red vehicular de 83,33 km²",Persona 1,45,2:00,"6,599 nodos, 15,375 aristas, 857.66 km, EPSG:32718",Modelo del grafo métrico simplificado y reproducible
+4,"La velocidad máxima falta en el 61,84%",Persona 1,45,2:45,"61.84% maxspeed nulo, 100% highway/oneway",Auditoría de OSM y justificación de length como costo físico
+5,Surco tiene más del doble de densidad vial,Persona 2,45,3:30,"101.3 vs 45.2 int/km², 14.7 vs 6.8 km/km²",Control de escala por área oficial: Surco duplica la densidad de La Molina
+6,La Molina tiene más calles sin salida,Persona 2,45,4:15,16.47% vs 10.17% dead-ends (+6.30 pp),Paradoja: grado medio similar pero trama dendrítica con trampas topológicas
+7,La conectividad inicial alcanza casi toda la red,Persona 2,45,5:00,"WCC 100%, SCC GCC 99.06% (6,537 nodos)",Conectividad inicial de línea base antes de aplicar fallas
+8,"El 14,17% de los nodos es un punto de corte",Persona 2,45,5:45,"935 articulaciones, 1,016 puentes topológicos",Teoría de SPOF: 1 de cada 7 intersecciones fragmenta el grafo
+9,Los caminos cortos se concentran en corredores,Persona 3,50,6:35,"Mapa térmico plasma, eje Panamericana-Primavera-Encalada",Lectura cartográfica de la convergencia geodésica metropolitana
+10,Corredores con mayor intermediación,Persona 3,40,7:15,"Top 10 BC, Nodo 9 (Alonso de Molina / Las Palmas, BC=0.303)",Hallazgo crítico: nodo 9 es a la vez cuello de botella y punto de articulación
+11,Dos equipamientos se asocian a nodos de corte,Persona 3,40,7:55,"29 POIs, 43.84 m dist media, 2 POIs vulnerables",Integración de policía y hospitales con riesgo de bloqueo directo
+12,La prioridad es medir el impacto de los cortes,Persona 3,35,8:30,"Simulaciones de percolación, curvas S(f) y E(f), delta L",Conclusión del Hito 1 y roadmap para el Proyecto Final (Hito 2)

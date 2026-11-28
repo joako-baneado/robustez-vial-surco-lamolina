@@ -1,0 +1,89 @@
+{
+  "fecha_extraccion_utc": "2026-11-28T19:57:53.711799+00:00",
+  "fecha_extraccion_lima": "2026-11-28T14:57:53.711799-05:00",
+  "crs_geografico": "EPSG:4326",
+  "crs_metrico": "EPSG:32718",
+  "consultas_osm": {
+    "distritos": [
+      "Santiago de Surco, Lima, Peru",
+      "La Molina, Lima, Peru"
+    ],
+    "network_type": "drive",
+    "retain_all": true,
+    "buffer_metros": 1000.0,
+    "poi_tags": {
+      "amenity": [
+        "hospital",
+        "police"
+      ]
+    },
+    "fuente": "OpenStreetMap / Overpass API / Nominatim (ODbL)"
+  },
+  "simplificacion_contexto": {
+    "nodos_pre_simplify": 51421,
+    "aristas_pre_simplify": 91858,
+    "nodos_post_simplify": 13339,
+    "aristas_post_simplify": 31550,
+    "nodos_eliminados_geometria": 38082,
+    "pct_reduccion_nodos": 74.06
+  },
+  "versiones_entorno": {
+    "osmnx": "2.2.0",
+    "networkx": "3.6.1",
+    "geopandas": "1.2.0",
+    "shapely": "2.1.2",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3"
+  },
+  "hashes_sha256": {
+    "data/grafos/conjunta.graphml": "419a7a279e8c5fb5bb6981a318aafbfbd433dad2723fcb8e130df404bcd9d8d9",
+    "data/grafos/context.graphml": "7d62ee1cbb6c9e2a592dd48e5d370d133e8a59ced271a9400cf8834fde9863e0",
+    "data/grafos/surco.graphml": "a963c432c112dce98e8637c37d895f65557ae90ac59b26b0a5f4c2834962670f",
+    "data/grafos/molina.graphml": "be6a384162de630f1bae5ecc1a09fe90c499cc5f0be2c585e6b2e349acf4cca1",
+    "data/capas/poligonos_distritos.geojson": "2408df81204f71b178937727963430e40c072370019b86e1b94135cdc7c33e48",
+    "data/capas/pois_equipamientos.geojson": "dd55b48b2de62ccd514c6bed05c722f7aa9c5f8d369b0e836f3e9d20295aedda"
+  },
+  "comparacion_con_tp": {
+    "motivo_redescarga": "En el Hito 1 (TP) se descargaron tres grafos independientes mediante ox.graph_from_place(..., simplify=True) sin margen territorial. Para el Hito 2 (TF) se requiere una única instantánea común con buffer de 1,000 m, retain_all=True y descarga inicial sin simplificar (simplify=False) para auditar el efecto de la simplificación, garantizar consistencia topológica exacta entre la red conjunta y los subgrafos distritales, y ejecutar el análisis de sensibilidad de borde.",
+    "tf_snapshot_utc": "2026-11-28T19:57:53.711799+00:00",
+    "tf_conteos": {
+      "conjunta": {
+        "nodos": 6696,
+        "aristas": 15500
+      },
+      "surco": {
+        "nodos": 3992,
+        "aristas": 9254
+      },
+      "molina": {
+        "nodos": 2704,
+        "aristas": 6209
+      },
+      "pois_total": 30,
+      "pois_por_amenity": {
+        "police": 26,
+        "hospital": 4
+      }
+    },
+    "tp_snapshot_fecha": "2026-10-01 16:43:57",
+    "tp_conteos": {
+      "conjunta": {
+        "nodos": 6599,
+        "aristas": 15375
+      },
+      "surco": {
+        "nodos": 3893,
+        "aristas": 9064
+      },
+      "molina": {
+        "nodos": 2641,
+        "aristas": 6123
+      },
+      "pois_total": 29,
+      "pois_por_amenity": {
+        "police": 25,
+        "hospital": 4
+      }
+    }
+  }
+}

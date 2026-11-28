@@ -1,0 +1,4 @@
+area_id,area,N,M_dirigidas,area_km2,intersecciones,densidad_intersecciones_km2,longitud_total_fisica_km,densidad_vial_km_km2,grado_medio_dir,grado_medio_fisico,pct_extremos,circuity,agrupamiento_no_dir,articulaciones,puentes,wcc_count,scc_count,Sw_0_pct,Ss_0_pct,diametro_scc_km,distancia_media_scc_km
+conjunta,Surco y La Molina,6696,15500,83.33,5829,69.95,871.7,10.46,4.63,2.87,12.95,1.043,0.0391,948,1056,28,86,98.73,97.85,22.4,7.99
+surco,Santiago de Surco,3992,9254,34.52,3582,103.78,518.44,15.02,4.64,2.92,10.27,1.036,0.0357,459,501,11,58,97.8,96.74,16.62,4.58
+molina,La Molina,2704,6209,48.82,2247,46.03,346.39,7.1,4.59,2.78,16.9,1.05,0.0442,498,568,21,44,97.71,96.71,13.03,4.85

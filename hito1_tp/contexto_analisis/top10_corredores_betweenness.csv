@@ -1,0 +1,11 @@
+﻿ranking,node_id,betweenness,es_punto_articulacion,utm_x,utm_y,calles_principales,diagnostico_riesgo
+1,472558144,0.362304,False,284885.97,8658391.52,Cristobal de Peralta Sur,Cuello de botella de flujo geodésico potencial
+2,4497467906,0.362154,False,284886.51,8658455.69,Avenida Panamericana Sur / Cristobal de Peralta Sur,Cuello de botella de flujo geodésico potencial
+3,393864276,0.347304,False,285139.6,8660164.77,Jirón Alonso de Molina,Cuello de botella de flujo geodésico potencial
+4,393864254,0.335721,False,285283.18,8660518.89,Avenida La Encalada / Avenida Primavera,Cuello de botella de flujo geodésico potencial
+5,421229667,0.312864,False,285132.59,8660158.65,Avenida Las Casuarinas / Jirón Alonso de Molina,Cuello de botella de flujo geodésico potencial
+6,421229465,0.306655,False,284947.68,8659961.2,Jirón Jerónimo de Aliaga Sur,Cuello de botella de flujo geodésico potencial
+7,421229582,0.304018,False,284940.17,8660029.61,Jirón Jerónimo de Aliaga Sur / Jirón Alonso de Molina,Cuello de botella de flujo geodésico potencial
+8,421229660,0.303999,False,285098.42,8660136.11,Jirón Alonso de Molina / Jirón Domingo de la Presa,Cuello de botella de flujo geodésico potencial
+9,421229419,0.303289,True,284984.43,8660048.51,Jirón Alonso de Molina / Las Palmas,Punto de Falla Catastrófico Dual (Alto flujo + Fragmentación local)
+10,421229368,0.303091,False,284973.91,8659888.26,Jirón Jerónimo de Aliaga Sur / Calle La Esparceta,Cuello de botella de flujo geodésico potencial

@@ -1,0 +1,103 @@
+====================================================================================
+REPORTE TECNICO COMPLETO - TRABAJO FINAL (HITO 2 - EB1)
+Extraccion OSM: 2026-11-28T14:57:53.711799-05:00 | CRS: EPSG:32718
+====================================================================================
+
+1. SIMPLIFICACION Y REDESCARGA RESPECTO AL TP
+  Contexto con buffer 1 km: 51421 -> 13339 nodos (-74.06% nodos de geometria)
+
+2. MORFOLOGIA Y CONECTIVIDAD INICIAL
+ area_id              area    N  M_dirigidas  area_km2  intersecciones  densidad_intersecciones_km2  longitud_total_fisica_km  densidad_vial_km_km2  grado_medio_dir  grado_medio_fisico  pct_extremos  circuity  agrupamiento_no_dir  articulaciones  puentes  wcc_count  scc_count  Sw_0_pct  Ss_0_pct  diametro_scc_km  distancia_media_scc_km
+conjunta Surco y La Molina 6696        15500     83.33            5829                        69.95                    871.70                 10.46             4.63                2.87         12.95     1.043               0.0391             948     1056         28         86     98.73     97.85            22.40                    7.99
+   surco Santiago de Surco 3992         9254     34.52            3582                       103.78                    518.44                 15.02             4.64                2.92         10.27     1.036               0.0357             459      501         11         58     97.80     96.74            16.62                    4.58
+  molina         La Molina 2704         6209     48.82            2247                        46.03                    346.39                  7.10             4.59                2.78         16.90     1.050               0.0442             498      568         21         44     97.71     96.71            13.03                    4.85
+
+3. ROBUSTEZ INTEGRADA (q_max = 0.50)
+ area_id              area         retiro    R_E  R_E_p025  R_E_p975   R_Ss   R_Sw
+conjunta Surco y La Molina          Grado 0.1437       NaN       NaN 0.1232 0.2293
+conjunta Surco y La Molina Intermediacion 0.1821       NaN       NaN 0.1097 0.2320
+conjunta Surco y La Molina      Aleatorio 0.2063    0.1695    0.2463 0.1916 0.4084
+   surco Santiago de Surco          Grado 0.1340       NaN       NaN 0.1698 0.2565
+   surco Santiago de Surco Intermediacion 0.1791       NaN       NaN 0.1514 0.2826
+   surco Santiago de Surco      Aleatorio 0.2468    0.2026    0.2963 0.2395 0.4466
+  molina         La Molina          Grado 0.2007       NaN       NaN 0.1671 0.2464
+  molina         La Molina Intermediacion 0.2543       NaN       NaN 0.1623 0.2125
+  molina         La Molina      Aleatorio 0.2404    0.2018    0.2756 0.2093 0.3779
+
+4. SENSIBILIDAD BORDE Y PANEL OD INDEPENDIENTE
+ area_id              area       variante  q_solicitado  q_efectivo_pct  E_rel  A_P_pct
+conjunta Surco y La Molina           core          0.00            0.00 1.0000   100.00
+conjunta Surco y La Molina   buffer_1000m          0.00            0.00 1.0000   100.00
+conjunta Surco y La Molina od_independent          0.00            0.00 1.0000   100.00
+conjunta Surco y La Molina           core          0.05            4.99 0.4573    26.76
+conjunta Surco y La Molina   buffer_1000m          0.05            4.99 0.5756    58.72
+conjunta Surco y La Molina od_independent          0.05            4.99 0.4632    24.72
+conjunta Surco y La Molina           core          0.10            9.99 0.2460     6.32
+conjunta Surco y La Molina   buffer_1000m          0.10            9.99 0.3471    27.86
+conjunta Surco y La Molina od_independent          0.10            9.99 0.2713     8.49
+   surco Santiago de Surco           core          0.00            0.00 1.0000   100.00
+   surco Santiago de Surco   buffer_1000m          0.00            0.00 1.0000   100.00
+   surco Santiago de Surco od_independent          0.00            0.00 1.0000   100.00
+   surco Santiago de Surco           core          0.05            4.98 0.5215    40.12
+   surco Santiago de Surco   buffer_1000m          0.05            4.98 0.6860    90.73
+   surco Santiago de Surco od_independent          0.05            4.98 0.6166    46.67
+   surco Santiago de Surco           core          0.10            9.99 0.2885    10.28
+   surco Santiago de Surco   buffer_1000m          0.10            9.99 0.4000    46.91
+   surco Santiago de Surco od_independent          0.10            9.99 0.3401     9.69
+  molina         La Molina           core          0.00            0.00 1.0000   100.00
+  molina         La Molina   buffer_1000m          0.00            0.00 1.0000   100.00
+  molina         La Molina od_independent          0.00            0.00 1.0000   100.00
+  molina         La Molina           core          0.05            4.99 0.5821    23.21
+  molina         La Molina   buffer_1000m          0.05            4.99 0.6244    36.54
+  molina         La Molina od_independent          0.05            4.99 0.4833    20.45
+  molina         La Molina           core          0.10            9.99 0.3938    13.39
+  molina         La Molina   buffer_1000m          0.10            9.99 0.4051    17.32
+  molina         La Molina od_independent          0.10            9.99 0.3530    15.07
+
+5. PANELES EXPLORATORIOS 96x64 (SEMILLAS 2026-2029)
+ area_id              area         retiro  media_R_E  min_R_E  max_R_E                                valores_por_semilla
+conjunta Surco y La Molina Intermediacion     0.1838   0.1519   0.2249 2026:0.1823; 2027:0.1759; 2028:0.2249; 2029:0.1519
+conjunta Surco y La Molina          Grado     0.1635   0.1415   0.2091 2026:0.1593; 2027:0.1415; 2028:0.2091; 2029:0.1442
+   surco Santiago de Surco Intermediacion     0.2106   0.1845   0.2514 2026:0.2146; 2027:0.2514; 2028:0.1845; 2029:0.1918
+   surco Santiago de Surco          Grado     0.1641   0.1337   0.2213 2026:0.1456; 2027:0.2213; 2028:0.1337; 2029:0.1558
+  molina         La Molina Intermediacion     0.2367   0.2112   0.2566 2026:0.2389; 2027:0.2112; 2028:0.2402; 2029:0.2566
+  molina         La Molina          Grado     0.1770   0.1564   0.1912 2026:0.1564; 2027:0.1790; 2028:0.1814; 2029:0.1912
+
+6. CIERRES INDIVIDUALES TOP-10 NODOS (CONJUNTA)
+ ranking_bc    node_id  betweenness_k300                                                        vias_asociadas  es_articulacion  E_rel  A_P_pct  Ss_pct
+          1  393864254          0.348555                               Avenida La Encalada / Avenida Primavera            False 0.9983   100.00   97.83
+          2  472558144          0.330152                  Avenida De los Ingenieros / Cristobal de Peralta Sur            False 0.8404    70.64   54.35
+          3 4497467906          0.330003                   Avenida Panamericana Sur / Cristobal de Peralta Sur            False 0.8404    70.64   54.35
+          4  393864276          0.310665 Avenida La Encalada / Avenida Las Casuarinas / Jirón Alonso de Molina            False 0.9978   100.00   97.83
+          5  421229667          0.292095                       Avenida Las Casuarinas / Jirón Alonso de Molina            False 0.9982   100.00   97.83
+          6  421229368          0.285318                     Calle La Esparceta / Jirón Jerónimo de Aliaga Sur            False 0.9999   100.00   97.83
+          7  421229582          0.284409                 Jirón Alonso de Molina / Jirón Jerónimo de Aliaga Sur            False 0.9998   100.00   97.83
+          8  421229660          0.284187                    Jirón Alonso de Molina / Jirón Domingo de la Presa            False 0.9998   100.00   97.82
+          9  421229465          0.283933                                          Jirón Jerónimo de Aliaga Sur            False 0.9998   100.00   97.83
+         10  421229419          0.283592                                   Jirón Alonso de Molina / Las Palmas             True 0.9998   100.00   97.82
+
+7. CIERRES INDIVIDUALES TOP-10 TRAMOS FISICOS (CONJUNTA)
+ orden          u           v                   nombre_via  longitud_m  es_puente  E_rel  A_P_pct  Ss_pct
+     1  472558144  4497467906     Cristobal de Peralta Sur       64.49      False 0.8404    70.64   54.35
+     2  393864276   421229667       Jirón Alonso de Molina        9.31      False 0.9982   100.00   97.85
+     3  393863589   393864254            Avenida Primavera       12.48      False 0.9985   100.00   97.85
+     4  421229660   421229667       Jirón Alonso de Molina       40.96      False 0.9998   100.00   97.85
+     5  421229368   421229465 Jirón Jerónimo de Aliaga Sur       77.91      False 0.9999   100.00   97.85
+     6  421229465   421229582 Jirón Jerónimo de Aliaga Sur       69.16      False 0.9998   100.00   97.85
+     7  421229419   421229582       Jirón Alonso de Molina       48.89      False 0.9998   100.00   97.85
+     8  421229419   421229660       Jirón Alonso de Molina      143.94      False 0.9998   100.00   97.85
+     9 3788360425  4497467906     Avenida Panamericana Sur      155.16      False 0.8770    73.76   54.38
+    10  472558144 13591094244    Avenida De los Ingenieros       17.30      False 0.8581    71.74   54.35
+
+8. EQUIPAMIENTOS CRITICOS (POIs)
+{
+  "total": 30,
+  "por_amenity": {
+    "police": 26,
+    "hospital": 4
+  },
+  "dist_mediana_m": 42.14,
+  "dist_media_m": 43.86,
+  "dist_max_m": 91.05,
+  "pois_en_articulaciones_conjunta": 2
+}
