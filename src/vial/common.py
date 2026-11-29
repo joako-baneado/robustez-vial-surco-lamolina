@@ -27,5 +27,5 @@ def sha256(path):
     return h.hexdigest()
 
 def versions():
-    names = ['osmnx', 'networkx', 'geopandas', 'shapely', 'numpy', 'scipy', 'pandas', 'matplotlib', 'streamlit']
+    names = ['osmnx', 'networkx', 'geopandas', 'shapely', 'numpy', 'scipy', 'pandas', 'matplotlib']
     return {name: importlib.metadata.version(name) for name in names}

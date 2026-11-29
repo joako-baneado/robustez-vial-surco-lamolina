@@ -3,15 +3,11 @@
 !/.gitignore
 !/.gitattributes
 !/README.md
-!/.github/
-!/.streamlit/
 !/src/
-!/tests/
 !/data/
 !/results/
 !/*.py
 !/*.ipynb
-!/*.ps1
 !/*.sh
 !/*.js
 !/*.ts
@@ -62,3 +58,10 @@ data/cache/
 
 # Exportador local del articulo, ajeno al analisis de redes
 /src/vial/report.py
+
+# Componentes locales de app, automatizacion y pruebas externas
+/app.py
+/.streamlit/
+/.github/
+/tests/
+/run.ps1

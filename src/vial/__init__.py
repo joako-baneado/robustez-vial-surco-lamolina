@@ -1,1 +1,1 @@
-"""Análisis vial reproducible. Las métricas se comparten con el explorador web."""
+"""Métricas y simulaciones reproducibles del proyecto académico de robustez vial."""

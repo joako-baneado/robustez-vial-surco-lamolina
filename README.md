@@ -1,37 +1,53 @@
 # Robustez vial de Santiago de Surco y La Molina
 
-Proyecto final de **Complex Networks · UPC · 2026-2**. Análisis de conectividad, eficiencia por distancia y acceso potencial a equipamientos ante fallas aleatorias y retiros dirigidos.
+Proyecto académico de **Complex Networks · UPC · 2026-2**. Analiza conectividad, eficiencia por distancia y acceso potencial a equipamientos ante fallas aleatorias y retiros dirigidos.
 
-## Notebook para revisar los cálculos y resultados
+## Cálculos y resultados
 
-**[TF_Calculos_y_Resultados.ipynb](TF_Calculos_y_Resultados.ipynb)** contiene las clases, fórmulas implementadas, muestreo, centralidades, simulaciones, sensibilidad, pruebas y gráficos en sus propias celdas, junto con las salidas de ejecución. No importa el código de `src/vial` ni genera LaTeX. Requiere las librerías, datos y resultados del repositorio.
+- **[TF_Calculos_y_Resultados.ipynb](TF_Calculos_y_Resultados.ipynb):** implementaciones de las métricas, selección de pares OD, centralidades, simulaciones, sensibilidad, comprobaciones numéricas y gráficos dentro de sus propias celdas. Incluye salidas de ejecución y no importa las implementaciones de `src/vial`.
+- **[Proyecto_Final_Reproducible.ipynb](Proyecto_Final_Reproducible.ipynb):** organiza las etapas del mismo análisis mediante funciones de `src/vial`.
 
-[Proyecto_Final_Reproducible.ipynb](Proyecto_Final_Reproducible.ipynb) ejecuta el flujo mediante módulos de `src/vial`. Contiene la secuencia de auditoría, centralidades, simulaciones, sensibilidad, validación y gráficos. Ambos usan la misma instantánea y algoritmos. En las centralidades se declara explícitamente la reutilización de CSV existentes; el notebook adicional permite desactivarla.
+Ambos usan los mismos datos y algoritmos. Se declara la reutilización de CSV de centralidad existentes; el notebook adicional permite recalcularlos desde cero. Las simulaciones trabajan con un panel OD fijo y rankings estáticos, con sensibilidad a muestra y borde.
 
-## Entregables
+## Datos y código
 
-El artículo científico y la presentación se entregan por separado. Este repositorio reúne los materiales computacionales:
+| Ruta | Contenido |
+|---|---|
+| `data/raw/` | Cuatro grafos del TF, límites, equipamientos, consultas y manifiesto de adquisición. |
+| `data/tp_original/` | Antecedentes del parcial para trazabilidad. Su notebook no se ejecuta como parte de las simulaciones finales. |
+| `results/` | Tablas, paneles OD, índices integrados, mapas, curvas y constancias de validación. |
+| `src/vial/metrics.py` | Rutas dirigidas, CSR, componentes, eficiencia, acceso y tramos físicos. |
+| `src/vial/research.py` | Auditoría, centralidades, ataques, cierres, sensibilidad y resúmenes. |
+| `src/vial/acquire.py` | Adquisición y preparación de una instantánea OSM. |
+| `src/vial/figures.py` | Mapas y gráficos del análisis. |
+| `src/vial/common.py` | Parámetros compartidos, rutas, hashes y registro de versiones. |
+| `src/vial/validate.py` | Integridad de datos y comprobaciones de resultados. |
 
-- `data/raw/`: cuatro grafos del TF, límites, equipamientos, consultas y manifiesto.
-- `data/tp_original/`: antecedentes del parcial para trazabilidad; no se ejecuta su notebook en el análisis final.
-- `results/`: tablas, paneles y figuras del análisis.
-- `src/vial/`: implementaciones modulares de métricas y experimentos; `tests/`: pruebas.
-- `requirements.txt` y `requirements.lock.txt`: entorno reproducible con Python 3.11.
+El artículo científico y la presentación se entregan por separado.
 
-## Ejecución
+## Reproducción
+
+Entorno: Python 3.11. Las versiones exactas se encuentran en `requirements.lock.txt`.
 
 ```powershell
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
-.venv\Scripts\python.exe -m pip install pytest jupyter
 ```
 
-Abrir el notebook desde la carpeta del proyecto y ejecutar las celdas en orden. Las simulaciones pueden tardar varios minutos. No redescargar OSM para reproducir las cifras entregadas.
+Abrir uno de los notebooks desde la carpeta del repositorio, seleccionar el entorno creado y ejecutar sus celdas en orden. El entorno incluye `ipykernel`; puede utilizarse desde un editor con soporte de notebooks. Las comprobaciones numéricas del notebook adicional utilizan `pytest` como librería de aserciones.
 
-Pruebas: `./run.ps1 test`. Análisis modular: `./run.ps1 all`. Explorador local: `./run.ps1 app`.
+Para ejecutar el análisis modular desde PowerShell:
+
+```powershell
+$env:PYTHONPATH = Join-Path (Get-Location) 'src'
+.venv\Scripts\python.exe -m vial.research all
+.venv\Scripts\python.exe -m vial.figures
+```
+
+Las simulaciones pueden tardar varios minutos. Para reproducir las cifras publicadas se usan los datos congelados: no es necesario ejecutar la adquisición de otra instantánea.
 
 ## Interpretación
 
 En el panel principal, R_E ante retiro estático por intermediación es 0,1791 en Surco y 0,2543 en La Molina. El orden se invierte en uno de cuatro paneles ampliados. Las conclusiones dependen de estrategia, muestra, indicador y borde; no representan tráfico observado ni una superioridad universal.
 
-Datos © OpenStreetMap contributors, ODbL. La bibliografía y los detalles metodológicos están en el artículo.
+Datos © OpenStreetMap contributors, ODbL. La bibliografía y el desarrollo científico están en el artículo final.
