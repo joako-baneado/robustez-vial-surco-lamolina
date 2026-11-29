@@ -1,0 +1,11 @@
+element,id,name,amenity,operator,healthcare,nearest_node,snap_distance_m,snap_over_100m,point_x,point_y,classification
+node,4487686413,DEMUNA,police,,,11822456827,45.69199344009205,False,286815.0178330577,8664824.908722512,seguridad_OSM_revisar
+node,4818236224,Puesto de auxilio rápido,police,,,1024445515,31.291434347669515,False,285687.95487959246,8664775.103489028,seguridad_OSM_revisar
+way,117005900,Hospital Carlos Alcántara Butterfield,hospital,EsSalud,hospital,8301948853,54.61599238030716,False,288225.6134931549,8665858.695872089,hospital_OSM
+way,319106551,Comisaría PNP Santa Felicia,police,,,13206315930,37.24898204543356,False,287183.3713792984,8664678.32948597,seguridad_OSM_revisar
+way,319119324,Comisaría PNP La Molina,police,,,1273954349,24.4683256157616,False,291388.4300788824,8664164.83077444,seguridad_OSM_revisar
+way,375577638,Divincri - La Molina,police,,,4354635952,63.06261785901873,False,294142.3632859824,8663163.810683884,seguridad_OSM_revisar
+way,522343719,Central de seguridad integral,police,,,471061960,79.57343905885654,False,287109.7240646753,8664778.140206492,seguridad_OSM_revisar
+way,807351015,Comisaría La Praderas,police,Policía Nacional del Perú,,422442169,34.04524007476836,False,289196.03951088805,8660010.547607942,seguridad_OSM_revisar
+way,835415398,Centro Médico Municipal Molisalud,hospital,Municipalidad de La Molina,hospital,1574755800,42.77804248589395,False,288175.147330937,8665664.258006174,hospital_OSM
+way,893575727,,police,,,471054843,24.73109123469806,False,288373.9688494749,8665305.512013504,seguridad_OSM_revisar
