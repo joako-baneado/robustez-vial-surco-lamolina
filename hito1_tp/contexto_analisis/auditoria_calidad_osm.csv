@@ -1,6 +1,0 @@
-﻿atributo,total_aristas,presentes,faltantes,pct_presentes,pct_faltantes,estrategia_metodologica
-name,15375,13587,1788,88.37,11.63,Utilizado para etiquetar corredores viales topológicos (11.63% nulos corresponden a enlaces y pasajes)
-highway,15375,15375,0,100.0,0.0,Integridad perfecta (100%). Usado para clasificar jerarquía de vías
-maxspeed,15375,5867,9508,38.16,61.84,Descartado como costo debido al 61.84% de nulos; se evitó imputación arbitraria
-lanes,15375,8636,6739,56.17,43.83,Auditado (43.83% nulos); no utilizado para capacidad por vacíos
-oneway,15375,15375,0,100.0,0.0,Integridad perfecta (100%). Modela los sentidos dirigidos reales de circulación vehicular

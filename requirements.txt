@@ -1,17 +1,2 @@
-# Dependencias exactas verificadas en la ejecución reproducible del TF (Hito 2 - EB1)
-# Python 3.12.10 | Curso: Complex Networks (1ACC0202) - UPC 2026-2
-osmnx==2.2.0
-networkx==3.6.1
-geopandas==1.2.0
-shapely==2.1.2
-pyogrio==0.13.0
-pyproj==3.8.0
-numpy==2.4.6
-scipy==1.18.0
-pandas==3.0.3
-matplotlib==3.11.0
-scikit-learn==1.9.0
-nbformat==5.10.4
-nbclient==0.11.0
-ipykernel>=6.30.0
-pytest==9.1.1
+# Entorno analítico exacto de la entrega; Python 3.11
+-r requirements.lock.txt

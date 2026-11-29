@@ -69,7 +69,7 @@ Crear un entorno Python 3.11 e instalar `python -m pip install -r requirements.t
 Grabar diez minutos con sus propias voces y adjuntar el video o su enlace al aula virtual. El guion no sustituye esa grabación. Ensayar fórmulas, resultados y limitaciones. El despliegue público de la app se realizará después, por decisión del usuario.
 
 Repositorio: https://github.com/joako-baneado/robustez-vial-surco-lamolina
-Rama: tf/mejora-investigacion-reproducible-20261129, carpeta tf_mejorado/.
+Rama: main (raíz del repositorio).
 Datos © OpenStreetMap contributors, ODbL. Las recomendaciones requieren verificación territorial.
 '''
 (DEST/'LEEME_ENTREGA.md').write_text(index, encoding='utf-8')

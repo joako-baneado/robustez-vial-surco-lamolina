@@ -1,16 +1,16 @@
-# Entornos y caché de Python / Jupyter
-__pycache__/
-*.py[cod]
-*$py.class
 .venv/
-venv/
+node_modules/
+.jupyter/
+tmp/
+output/*.zip
+output/*.mp4
+presentation/media/
+paper/preflight.*
+__pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
-cache/
-
-# Archivos temporales y multimedia pesados
-*.mp4
-*.tmp
+data/cache/
 *.log
-.DS_Store
-Thumbs.db
+*.aux
+*.out
+*.synctex.gz
