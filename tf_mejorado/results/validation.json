@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "checks": [
+    "SHA256: boundaries.geojson",
+    "SHA256: conjunta.graphml",
+    "SHA256: context.graphml",
+    "SHA256: molina.graphml",
+    "SHA256: pois.geojson",
+    "SHA256: surco.graphml",
+    "SHA256: queries.json",
+    "TP original: archivos exactos del commit y manifiesto verificados",
+    "conjunta: 32 trayectorias completas; invariantes de conectividad, eficiencia y acceso",
+    "surco: 32 trayectorias completas; invariantes de conectividad, eficiencia y acceso",
+    "molina: 32 trayectorias completas; invariantes de conectividad, eficiencia y acceso"
+  ],
+  "code_sha256": {
+    "src\\vial\\acquire.py": "7b449b830ad296f41c45915a3412f1a46c6626512350c83c4322e6e2efe1eeaf",
+    "src\\vial\\common.py": "71fb411b8a691797bc1593e954b2e20a8c95b6bbbc8e280ab12210d9a916b17e",
+    "src\\vial\\figures.py": "3350b6c31d44d8491c2c10f3f9ea4f1f9978edf53e259ffcecb6d1afe9aeb9bb",
+    "src\\vial\\metrics.py": "7dc209dd298c229b7ec950a97af632b19bb7b2b14a64eb7216bffa9e7c6af99f",
+    "src\\vial\\recover_tp.py": "9b3039646dc51b71bb0f7d09086f611e28cf24963650fae5bebe7147fd078a4f",
+    "src\\vial\\report.py": "64e5cfa0065b59dc1654d99da3ec4d378a697ea059a27f2e47fb5ef052ba2f67",
+    "src\\vial\\research.py": "d2d049b065f56c4485d82756633f61f954c13c5ba94a1df151ec32330769d750",
+    "src\\vial\\validate.py": "0ec1d4098e4c9ee34b910fac6c1ce5f2da3684ecdf5645c84ace48b27a64664d",
+    "src\\vial\\__init__.py": "577e27afa206cdc43c8c4ebd3f7c27f07fa2cbaa954fbf58c0625cee4736ec9e"
+  }
+}

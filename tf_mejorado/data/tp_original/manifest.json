@@ -1,0 +1,44 @@
+{
+  "source_repository": "https://github.com/joako-baneado/robustez-vial-surco-lamolina",
+  "commit": "0a1cfb55d61c175b5e62f868e1e7cbb1f82b58de",
+  "recovered_utc": "2026-11-29T12:44:27.747445+00:00",
+  "files": {
+    "grafo_surco_lamolina_proyectado.graphml": {
+      "sha256": "3fc155243179b8fd0b58225aeb085387152765625aa342e6ff73ad4261985fa7",
+      "git_path": "hito1_tp/grafos/grafo_surco_lamolina_proyectado.graphml",
+      "bytes": 7692521
+    },
+    "grafo_surco_proyectado.graphml": {
+      "sha256": "1d70cbbb38400d9ecec35abb63d45b6e4c22f8d4ba076512192058ecf9859db5",
+      "git_path": "hito1_tp/grafos/grafo_surco_proyectado.graphml",
+      "bytes": 4489263
+    },
+    "grafo_lamolina_proyectado.graphml": {
+      "sha256": "c2576e529776057cede281be9580be821e0631c9c0ad2890ad40a4c172705a90",
+      "git_path": "hito1_tp/grafos/grafo_lamolina_proyectado.graphml",
+      "bytes": 3093512
+    },
+    "metricas_robustez.json": {
+      "sha256": "74ec78fd040c0bd4d2adbe6e82fb8e090e8d94f535d3d4d33819bafe053a78bf",
+      "git_path": "hito1_tp/metricas_robustez.json",
+      "bytes": 8059
+    },
+    "TP_complexnetworks.ipynb": {
+      "sha256": "b2a6b95d5524d5c0bd370428c70daa7e3c80ceaccee2734cbbc887b5c069a429",
+      "git_path": "hito1_tp/TP_complexnetworks.ipynb",
+      "bytes": 862293
+    }
+  },
+  "tp_metadata_as_reported": {
+    "fecha_extraccion": "2026-10-01 16:43:57",
+    "osmnx_version": "2.1.1",
+    "networkx_version": "3.7",
+    "crs_metrico": "EPSG:32718",
+    "area_estudio": [
+      "Santiago de Surco, Lima, Peru",
+      "La Molina, Lima, Peru"
+    ]
+  },
+  "methodological_choice": "TF mantiene la extracción común con buffer de 1 km y retain_all=True; TP se conserva como antecedente verificable. No se atribuyen diferencias únicamente al tiempo.",
+  "graphml_explanation": "Archivo de nodos, aristas y atributos del grafo; permite recalcular sin consultar OSM."
+}

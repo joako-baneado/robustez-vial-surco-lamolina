@@ -1,0 +1,31 @@
+element,id,name,amenity,operator,healthcare,nearest_node,snap_distance_m,snap_over_100m,point_x,point_y,classification
+node,3196468256,Serenazgo,police,PNP,,3975072373,11.135473282816472,False,284604.33575142524,8660445.493333613,seguridad_OSM_revisar
+node,4487686413,DEMUNA,police,,,11822456827,45.69199344009205,False,286815.0178330577,8664824.908722512,seguridad_OSM_revisar
+node,4818236224,Puesto de auxilio rápido,police,,,1024445515,31.291434347669515,False,285687.95487959246,8664775.103489028,seguridad_OSM_revisar
+way,117005900,Hospital Carlos Alcántara Butterfield,hospital,EsSalud,hospital,8301948853,54.61599238030716,False,288225.6134931549,8665858.695872089,hospital_OSM
+way,185197319,Hospital Municipal de Surco,hospital,Ministerio de Salud,hospital,1957550124,65.63234595607288,False,281718.41373274906,8656706.3425516,hospital_OSM
+way,319106551,Comisaría PNP Santa Felicia,police,,,13206315930,37.24898204543356,False,287183.3713792984,8664678.32948597,seguridad_OSM_revisar
+way,319119324,Comisaría PNP La Molina,police,,,1273954349,24.4683256157616,False,291388.4300788824,8664164.83077444,seguridad_OSM_revisar
+way,319715061,Comisaría PNP Monterrico,police,,,4353165250,69.68302109564027,False,285201.7350092036,8662189.753209792,seguridad_OSM_revisar
+way,319716309,Comisaría PNP Santiago de Surco,police,,,1836892811,91.05256568881337,False,282021.39955824515,8656567.307421789,seguridad_OSM_revisar
+way,319719907,Comisaría PNP Sagitario,police,Policía Nacional del Perú,,2293198562,39.72385278413422,False,282728.1984474184,8654412.222019685,seguridad_OSM_revisar
+way,375577638,Divincri - La Molina,police,,,4354635952,63.06261785901873,False,294142.3632859824,8663163.810683884,seguridad_OSM_revisar
+way,391969601,Hospital Municipal Surco Salud,hospital,,hospital,1414370597,66.68539525305046,False,284106.47000259475,8656287.37676725,hospital_OSM
+way,423727900,Centro de Videovigilancia Sagitario,police,,,1844716807,68.0035090348991,False,282814.2960776662,8654542.297731113,seguridad_OSM_revisar
+way,434800848,Miraflores Seguridad Ciudadana,police,,,4354621323,20.832096085441144,False,281923.6095755739,8658409.062312702,seguridad_OSM_revisar
+way,436460190,,police,,,5476735786,19.335433184826833,False,281758.7639228215,8657442.314769693,seguridad_OSM_revisar
+way,436565620,,police,,,440184620,21.689529729654417,False,282338.47069465823,8657548.422156861,seguridad_OSM_revisar
+way,436581955,Centro de Atención Inmediata,police,,,316069719,49.98112943215646,False,281453.18966488686,8657737.788179703,seguridad_OSM_revisar
+way,439050670,OCN Interpol,police,,,393867109,85.7883939885324,False,285200.09705313126,8662165.930908505,seguridad_OSM_revisar
+way,446225044,Centro de obervación Serenazgo Surco,police,,,1273962405,17.66272051061611,False,283302.5865898602,8656252.23668467,seguridad_OSM_revisar
+way,511851551,Centro de Observaión y Videovigilancia,police,,,1957562196,12.62032441051776,False,282094.42089558544,8656859.095667282,seguridad_OSM_revisar
+way,522343719,Central de seguridad integral,police,,,471061960,79.57343905885654,False,287109.7240646753,8664778.140206492,seguridad_OSM_revisar
+way,544235966,,police,,,440918198,24.80321461807418,False,283233.69190992333,8657923.46197145,seguridad_OSM_revisar
+way,561370572,,police,,,1273875572,16.59405267418373,False,282980.63302214816,8658245.374603417,seguridad_OSM_revisar
+way,807351015,Comisaría La Praderas,police,Policía Nacional del Perú,,422442169,34.04524007476836,False,289196.03951088805,8660010.547607942,seguridad_OSM_revisar
+way,835415398,Centro Médico Municipal Molisalud,hospital,Municipalidad de La Molina,hospital,1574755800,42.77804248589395,False,288175.147330937,8665664.258006174,hospital_OSM
+way,893575727,,police,,,471054843,24.73109123469806,False,288373.9688494749,8665305.512013504,seguridad_OSM_revisar
+way,1132539963,Dirección de Policía Fiscal,police,Policía Nacional del Perú,,421241978,47.71448027000429,False,285295.1341919955,8658534.863761023,seguridad_OSM_revisar
+way,1132561679,Dirección de Seguridad Ciudadana,police,Policía Nacional del Perú,,4352758564,43.981956268137694,False,284085.5890455565,8660067.065189276,seguridad_OSM_revisar
+way,1415299768,Centro de Videovigilancia Aviación,police,Municipalidad de Santiago de Surco,,2011554149,41.500385305293996,False,282496.5762488577,8659213.168115485,seguridad_OSM_revisar
+way,1476343869,Serenazgo Surco,police,Municipalidad de Surco,,6294974581,63.82124564719558,False,285245.3607576756,8661750.79429603,seguridad_OSM_revisar

@@ -1,0 +1,4 @@
+area,name,tp_nodes,tf_nodes,tp_arcs,tf_arcs,shared_node_ids,tp_nodes_retained_fraction,tp_articulations_simple,tp_bridges_simple,tp_scc_fraction,tp_created_date,tp_crs
+conjunta,Surco y La Molina,6599,6696,15375,15500,6571,0.9957569328686164,935,1016,0.9906046370662221,2026-10-01 16:44:25,EPSG:32718
+surco,Santiago de Surco,3893,3992,9064,9254,3884,0.9976881582327254,446,479,0.9899820190084767,2026-10-01 16:54:17,EPSG:32718
+molina,La Molina,2641,2704,6123,6209,2622,0.9928057553956835,493,542,0.9875047330556608,2026-10-01 16:54:31,EPSG:32718

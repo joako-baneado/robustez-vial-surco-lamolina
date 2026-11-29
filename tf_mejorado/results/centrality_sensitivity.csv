@@ -1,0 +1,7 @@
+area,comparison,reference,spearman,top20_overlap
+conjunta,bc_k150_seed42,bc_k300_seed42,0.970372749371589,0.55
+conjunta,bc_k150_seed73,bc_k300_seed42,0.9150000757669935,0.7
+surco,bc_k150_seed42,bc_k300_seed42,0.9801901400850387,0.9
+surco,bc_k150_seed73,bc_k300_seed42,0.9326017008085726,0.85
+molina,bc_k150_seed42,bc_k300_seed42,0.9854383136016698,0.8
+molina,bc_k150_seed73,bc_k300_seed42,0.960952686034766,0.8

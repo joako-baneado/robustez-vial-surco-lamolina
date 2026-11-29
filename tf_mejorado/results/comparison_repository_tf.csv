@@ -1,0 +1,5 @@
+area,same_node_ids,same_directed_edge_ids,max_length_difference_m,max_coordinate_difference_m,byte_identical
+conjunta,True,True,0.0,1.862645149230957e-09,False
+surco,True,True,0.0,0.0,False
+molina,True,True,0.0,1.862645149230957e-09,False
+context,True,True,0.0,1.862645149230957e-09,False

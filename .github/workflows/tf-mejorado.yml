@@ -1,0 +1,26 @@
+name: Validar TF mejorado
+on:
+  push:
+    paths: ['tf_mejorado/**', '.github/workflows/tf-mejorado.yml']
+  pull_request:
+    paths: ['tf_mejorado/**', '.github/workflows/tf-mejorado.yml']
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: tf_mejorado
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: tf_mejorado/requirements.lock.txt
+      - run: python -m pip install -r requirements.txt
+      - run: python -m pytest -q
+      - name: Comprobar grafos e invariantes
+        env:
+          PYTHONPATH: src
+        run: python -m vial.validate

@@ -1,0 +1,16 @@
+.venv/
+node_modules/
+.jupyter/
+tmp/
+output/*.zip
+output/*.mp4
+presentation/media/
+paper/preflight.*
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+data/cache/
+*.log
+*.aux
+*.out
+*.synctex.gz

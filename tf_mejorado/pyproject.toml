@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "surco-molina-robustez"
+version = "0.1.0"
+description = "Robustez reproducible de redes viales dirigidas de Surco y La Molina"
+requires-python = ">=3.11"
+dependencies = ["osmnx>=2.1,<3", "numpy>=2,<3", "scipy>=1.14,<2", "pandas>=2.2,<4", "matplotlib>=3.9,<4", "streamlit>=1.67,<2", "nbformat>=5,<6", "nbclient>=0.10,<1", "ipykernel>=6", "folium>=0.18"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
