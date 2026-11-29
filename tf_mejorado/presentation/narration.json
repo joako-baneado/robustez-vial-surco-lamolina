@@ -1,0 +1,78 @@
+{
+  "recording_mode": "team_own_voice",
+  "target_seconds": 600,
+  "slides": [
+    {
+      "number": 1,
+      "start_seconds": 0,
+      "end_seconds": 50,
+      "text": "Este trabajo evalúa la vulnerabilidad estructural de las redes viales de Santiago de Surco y La Molina. La pregunta es qué cambia en la conectividad, las distancias de recorrido y el acceso a equipamientos cuando se retiran intersecciones o se cierran tramos. El estudio continúa el trabajo parcial y añade simulaciones, análisis de sensibilidad y validaciones reproducibles. Nuestro modelo es vehicular, dirigido y ponderado por longitud. Esto permite estudiar alternativas de conexión, pero no estimar congestión observada ni tiempos reales. La sustentación será narrada con la voz de los integrantes del equipo; este guion permite preparar y ensayar la exposición. Durante la presentación distinguiremos los resultados comprobados de sus límites y de las recomendaciones que necesitan verificación territorial."
+    },
+    {
+      "number": 2,
+      "start_seconds": 50,
+      "end_seconds": 100,
+      "text": "Primero aseguramos la continuidad con el trabajo parcial. Recuperamos sus tres grafos originales desde el repositorio del equipo y conservamos el identificador del commit y los hashes de cada archivo. GraphML es el formato que guarda nodos, conexiones y atributos; permite recalcular sin descargar otra vez OpenStreetMap. El grafo conjunto del parcial tiene seis mil quinientos noventa y nueve nodos y quince mil trescientas setenta y cinco aristas. La red conjunta del final tiene seis mil seiscientos noventa y seis nodos y quince mil quinientas aristas. Conserva seis mil quinientos setenta y un identificadores anteriores. Las diferencias combinan fecha y procedimiento de recorte: no prueban, por sí solas, una evolución temporal de la ciudad."
+    },
+    {
+      "number": 3,
+      "start_seconds": 100,
+      "end_seconds": 150,
+      "text": "Para el final construimos una sola extracción común de OpenStreetMap alrededor de la unión distrital, con un margen exterior de un kilómetro. Conservamos todas las componentes y proyectamos a UTM dieciocho sur para calcular metros y áreas correctamente. La red contextual pasa de cincuenta y un mil cuatrocientos veintiún nodos antes de simplificar a trece mil trescientos treinta y nueve después. Luego obtenemos subgrafos distritales consistentes. Auditamos nombres, carriles, velocidades y sentidos. Como las velocidades están incompletas, no inventamos tiempos de viaje. También integramos cuatro registros hospital y veintiséis registros police de OpenStreetMap. Estas etiquetas no equivalen a un inventario oficial ni a entradas verificadas en campo."
+    },
+    {
+      "number": 4,
+      "start_seconds": 150,
+      "end_seconds": 200,
+      "text": "El modelo es un multigrafo dirigido: una calle de doble sentido puede representarse mediante dos aristas, y varias vías distintas pueden conectar el mismo par de nodos. Por eso cerrar una intersección y cerrar un tramo físico son intervenciones diferentes. Para rutas mínimas usamos la menor longitud entre alternativas disponibles y respetamos su dirección. Definimos un panel fijo de cuarenta y ocho orígenes y treinta y dos destinos, excluyendo autopares y conexiones inicialmente imposibles. Si después desaparece un extremo o una ruta, ese par permanece en el denominador y aporta cero a la eficiencia. Esta decisión evita que el análisis parezca mejorar simplemente porque se dejaron de contar los viajes que ya no pueden realizarse."
+    },
+    {
+      "number": 5,
+      "start_seconds": 200,
+      "end_seconds": 250,
+      "text": "Comparamos tres estrategias de daño: fallas aleatorias uniformes, retiros por grado y retiros por intermediación. Los rankings dirigidos se calculan sobre la red inicial y no se actualizan después de cada corte. Para cada una de las tres áreas ejecutamos treinta trayectorias aleatorias; con las dos dirigidas obtenemos noventa y seis trayectorias principales. Evaluamos desde cero hasta cincuenta por ciento de nodos retirados, con más detalle al inicio. Cada trayectoria elimina conjuntos anidados, de modo que conectividad y eficiencia no deberían aumentar. Las bandas de los gráficos son percentiles entre realizaciones aleatorias. Describen variabilidad experimental y no deben presentarse como intervalos de confianza de la media ni como probabilidades de desastres reales."
+    },
+    {
+      "number": 6,
+      "start_seconds": 250,
+      "end_seconds": 300,
+      "text": "El diagnóstico inicial muestra diferencias morfológicas claras. Surco tiene alrededor de ciento cuatro intersecciones por kilómetro cuadrado y La Molina alrededor de cuarenta y seis. La proporción de extremos de calle es aproximadamente diez por ciento en Surco y diecisiete por ciento en La Molina. Esos resultados motivaron la hipótesis de mayor vulnerabilidad de La Molina, pero no la demuestran. La intermediación identifica concentración de rutas mínimas potenciales, no flujo vehicular observado. Para comprobar la aproximación comparamos muestras de ciento cincuenta y trescientos orígenes y dos semillas. Las puntuaciones tienen correlación alta, aunque algunos integrantes del grupo de veinte nodos principales cambian. Por eso también analizamos si esa variación modifica las consecuencias del daño."
+    },
+    {
+      "number": 7,
+      "start_seconds": 300,
+      "end_seconds": 350,
+      "text": "El primer resultado experimental es la degradación del mayor componente fuertemente conexo. Dentro de él existen rutas dirigidas de ida y vuelta entre sus nodos. Su tamaño se divide por el número inicial de nodos, sin cambiar el denominador conforme avanza el daño. También calculamos componentes débiles, que ignoran los sentidos de circulación. La red conjunta comienza con alrededor del noventa y siete coma ochenta y cinco por ciento de sus nodos en la mayor componente fuerte. Conservar las componentes pequeñas evita elevar artificialmente ese valor. Las curvas permiten comparar la fragmentación ante cada estrategia, pero no explican por sí solas cuánto se alargan los recorridos. Para eso necesitamos la eficiencia y la proporción de pares que siguen conectados."
+    },
+    {
+      "number": 8,
+      "start_seconds": 350,
+      "end_seconds": 400,
+      "text": "La eficiencia se calcula con inversos de distancias dirigidas y se normaliza por el estado inicial. Un par desconectado contribuye cero. Resumimos cada curva con su área integrada sobre el mismo intervalo de daño. Ante retiros por intermediación, el índice principal es cero coma uno siete nueve en Surco y cero coma dos cinco cuatro en La Molina. En esta comparación Surco conserva menos eficiencia integrada, lo que contradice la inferencia inicial basada únicamente en densidad. El retiro por grado puede ser más dañino que un ranking estático de intermediación. No hay garantía de que la centralidad inicial siga identificando los elementos más perjudiciales después de muchos cortes. Además, retirar igual número de nodos no significa cerrar igual longitud vial."
+    },
+    {
+      "number": 9,
+      "start_seconds": 400,
+      "end_seconds": 450,
+      "text": "Antes de concluir que existe un distrito ganador, ampliamos el análisis a cuatro paneles independientes de noventa y seis orígenes y sesenta y cuatro destinos. Conservamos y reportamos todas las semillas, sin elegir retrospectivamente la más favorable. El orden distrital cambia en uno de esos cuatro paneles. Por tanto, el resultado del panel principal no establece una superioridad universal ni una diferencia estadísticamente demostrada. Esta sensibilidad es un hallazgo relevante: muestra cuánto puede influir el universo de recorridos evaluado. También comparamos el efecto de rankings obtenidos con distintas muestras de intermediación. Una correlación alta entre puntuaciones no basta para asegurar que todos los cortes seleccionados tengan las mismas consecuencias espaciales."
+    },
+    {
+      "number": 10,
+      "start_seconds": 450,
+      "end_seconds": 500,
+      "text": "Otro control importante es el borde territorial. Una ruta puede salir de un distrito y volver a entrar; recortar estrictamente el grafo puede eliminar esa alternativa. Comparamos los mismos pares y los mismos nodos interiores retirados, permitiendo ahora desplazamientos por el margen exterior de un kilómetro. En Surco, ante aproximadamente cinco por ciento de retiros por intermediación, la eficiencia relativa pasa de cero coma cinco dos dos en el núcleo a cero coma seis ocho seis con rutas externas. Esto muestra que parte del impacto depende del recorte. El mapa ilustra además cómo se distribuye la fragmentación. Un margen de un kilómetro no captura necesariamente todos los desvíos metropolitanos y no elimina por completo el problema de borde."
+    },
+    {
+      "number": 11,
+      "start_seconds": 500,
+      "end_seconds": 550,
+      "text": "Para los equipamientos calculamos la distancia dirigida mínima desde orígenes fijos hasta algún nodo asociado a cada clase de servicio. Los orígenes eliminados se mantienen como no servidos. El indicador mide acceso potencial desde nodos; no porcentaje de población atendida ni capacidad operativa de un hospital. Los registros police son heterogéneos: incluyen comisarías, serenazgo y etiquetas que requieren revisión. De manera similar, una instalación cercana a una articulación no deja automáticamente de funcionar cuando se elimina ese nodo en el modelo. Puede tener otras entradas o conexiones que no representamos. Por eso presentamos los resultados de acceso junto a las limitaciones de inventario y asociación espacial, y evitamos convertir proximidad en una conclusión operativa no comprobada."
+    },
+    {
+      "number": 12,
+      "start_seconds": 550,
+      "end_seconds": 600,
+      "text": "La conclusión principal es que la morfología inicial no determina por sí sola la robustez vial. El impacto depende de la estrategia de daño, la dirección de las vías, los recorridos evaluados y el borde espacial. La investigación mejora el parcial al medir esas consecuencias y mostrar explícitamente su sensibilidad. Entregamos grafos congelados, consultas y hashes, código modular, pruebas y un notebook ejecutable, además del artículo y las figuras. La aplicación permite explorar cortes con los mismos cálculos. Los resultados sirven para priorizar verificaciones territoriales, no para recomendar obras sin una evaluación adicional. Como siguientes pasos proponemos entradas verificadas, demanda, capacidades y tiempos de reparación, que permitirían estudiar accesibilidad funcional y recuperación temporal con mayor realismo."
+    }
+  ]
+}
