@@ -1,3 +1,5 @@
+> **Entrega mejorada del TF (29/11/2026):** artículo de 17 páginas, PowerPoint editable, notebook ejecutado, código y datos completos en [tf_mejorado/LEEME_ENTREGA.md](tf_mejorado/LEEME_ENTREGA.md). Continúa el TP y añade simulaciones dirigidas/aleatorias y sensibilidad de muestra, parámetros y borde. El video será grabado por los integrantes con voz propia. Véase la [matriz de rúbrica](tf_mejorado/REVISION_RUBRICA.md).
+
 # Robustez y Vulnerabilidad Estructural de la Red Vial: Santiago de Surco y La Molina
 
 Proyecto aplicado del curso **Complex Networks (`1ACC0202`)** — Periodo **2026-2**, Escuela de Ciencias de la Computación, **Universidad Peruana de Ciencias Aplicadas (UPC)**.  
