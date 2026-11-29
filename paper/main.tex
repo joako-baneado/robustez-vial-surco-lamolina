@@ -1,13 +1,19 @@
 \documentclass[11pt,a4paper]{article}
-\usepackage[utf8]{inputenc}
-\usepackage[T1]{fontenc}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[utf8]{inputenc}
+  \usepackage[T1]{fontenc}
+  \usepackage{lmodern}
+\else
+  \usepackage{fontspec}
+\fi
 \usepackage[spanish,es-tabla]{babel}
 \usepackage[margin=2.35cm]{geometry}
-\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,longtable,graphicx,float}
+\usepackage{microtype,amsmath,amssymb,booktabs,graphicx,float}
 \usepackage[round,authoryear]{natbib}
 \usepackage{xcolor}
-\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
 \usepackage{caption,placeins}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
 \captionsetup{font=small,labelfont=bf}
 \setlength{\parskip}{4pt}
 \setcounter{totalnumber}{8}
@@ -79,7 +85,7 @@ El estado tras retirar $r$ nodos es
 \begin{equation}
  G_q=G_0[V_0\setminus R_q],\qquad q=\frac{r}{N_0},\qquad r=\lfloor q_{\mathrm{solicitado}}N_0\rfloor.
 \end{equation}
-Se retiran también sus aristas incidentes. Se registran la fracción solicitada y la efectiva para no ocultar el redondeo. Se evalúan $q\in\{0,.005,.01,.02,.03,.05,.075,.10,.15,.20,.25,.30,.40,.50\}$. La densidad de evaluaciones es mayor al inicio porque pocos cierres pueden causar pérdidas relevantes.
+Se retiran también sus aristas incidentes. Se registran la fracción solicitada y la efectiva para no ocultar el redondeo. Se evalúan $q\in\{0;\allowbreak\; 0{,}005;\allowbreak\; 0{,}01;\allowbreak\; 0{,}02;\allowbreak\; 0{,}03;\allowbreak\; 0{,}05;\allowbreak\; 0{,}075;\allowbreak\; 0{,}10;\allowbreak\; 0{,}15;\allowbreak\; 0{,}20;\allowbreak\; 0{,}25;\allowbreak\; 0{,}30;\allowbreak\; 0{,}40;\allowbreak\; 0{,}50\}$. La densidad de evaluaciones es mayor al inicio porque pocos cierres pueden causar pérdidas relevantes.
 
 Se comparan: (a) permutaciones uniformes aleatorias sin reemplazo; (b) orden descendente de grado del grafo físico simple; y (c) orden descendente de intermediación ponderada. Los rankings dirigidos se calculan en el estado inicial, permanecen fijos y desempatan por identificador. No se confunde esta estrategia estática con un adversario que recalcula centralidad después de cada corte. Cada realización aleatoria usa una permutación completa, de modo que los conjuntos retirados son anidados. Se ejecutan 30 realizaciones por área con semillas registradas e independientes entre áreas.
 
@@ -123,15 +129,18 @@ Se simulan individualmente los diez nodos de mayor intermediación de cada área
 Para una métrica $M$ se resume la curva mediante
 \begin{equation}
  R_M=\frac{1}{q_{\max}}\int_0^{q_{\max}}\frac{M(q)}{M(0)}\,dq,
- \qquad q_{\max}=0.50,
+ \qquad q_{\max}=0{,}50,
 \end{equation}
-aproximada por trapecios sobre la malla común de fracciones solicitadas; en cada punto se evalúa el grafo con $\lfloor qN_0\rfloor$ nodos retirados. Las fracciones efectivas se entregan separadamente, con una diferencia menor a $1/N_0$. Así se conserva exactamente el mismo intervalo de integración entre áreas. Valores altos indican mayor desempeño conservado dentro del intervalo estudiado. No se extrapola al colapso completo ni se interpreta el área como tiempo de recuperación. Para fallas aleatorias se reportan media y percentiles 2.5--97.5 de trayectorias; las bandas describen dispersión entre realizaciones, no intervalos de confianza de la media.
+aproximada por trapecios sobre la malla común de fracciones solicitadas; en cada punto se evalúa el grafo con $\lfloor qN_0\rfloor$ nodos retirados. Las fracciones efectivas se entregan separadamente, con una diferencia menor a $1/N_0$. Así se conserva exactamente el mismo intervalo de integración entre áreas. Valores altos indican mayor desempeño conservado dentro del intervalo estudiado. No se extrapola al colapso completo ni se interpreta el área como tiempo de recuperación. Para fallas aleatorias se reportan media y percentiles 2,5--97,5 de trayectorias; las bandas describen dispersión entre realizaciones, no intervalos de confianza de la media.
 
 Se compara intermediación con $k=150$ y semillas 42/73 frente a $k=300$, semilla 42, mediante Spearman y solapamiento de los veinte primeros nodos. El ranking principal usa $k=300$. La estabilidad de rankings y sus efectos se comparan a 5, 10 y 20 por ciento de daño. Una muestra OD independiente de 96 orígenes y 64 destinos evalúa estados 0, 5 y 10\% de daño. Se añaden además cuatro paneles independientes completos de 96 orígenes y 64 destinos, semillas 2026--2029, para verificar la sensibilidad del índice integrado. Esta ampliación es exploratoria y se informa sin sustituir el panel principal. Su diferencia no es un intervalo inferencial; permite detectar dependencia relevante de la muestra.
 
 Para sensibilidad de borde se mantienen los mismos pares inicialmente alcanzables y los mismos nodos interiores retirados, pero se permiten rutas por la red con buffer. Cada curva de eficiencia se normaliza por su propio estado inicial. Esta comparación mide alternativas externas locales; un margen de 1 km no demuestra que se hayan incluido todos los desvíos metropolitanos.
 
 Las pruebas automatizadas verifican dirección, uso del mínimo entre aristas paralelas, denominadores OD constantes, eliminación de articulaciones, desconexión de extremos, falta de equipamientos y conservación de rutas alternativas al cerrar un tramo. El diámetro dirigido ponderado se calcula exactamente sobre la mayor SCC; no se atribuye al grafo desconectado completo. Se documentan además grado, agrupamiento no dirigido, cercanía entrante/saliente e importancia PageRank con transiciones no ponderadas: la longitud es costo, no fuerza de afinidad.
+
+\subsection{Herramientas y entorno reproducible}
+El procesamiento, las simulaciones y las visualizaciones se implementaron en Python 3.11 con \texttt{osmnx}, \texttt{networkx}, \texttt{geopandas}, \texttt{shapely}, \texttt{numpy}, \texttt{scipy}, \texttt{pandas} y \texttt{matplotlib}, junto con \texttt{pytest} para pruebas unitarias y \texttt{streamlit} para el explorador local. Toda la ejecución ordinaria consume exclusivamente los archivos congelados en formato GraphML y GeoJSON con semillas aleatorias fijas, dependencias fijadas en \texttt{requirements.lock.txt} y trazabilidad de consultas y hashes SHA-256 documentada en el Anexo~A.
 
 \section{Resultados}
 \input{generated/results.tex}
@@ -151,6 +160,7 @@ Las articulaciones periféricas pueden aislar pocos nodos, mientras un nodo no a
 \input{generated/conclusions.tex}
 
 \renewcommand{\refname}{7. Referencias}
+\addcontentsline{toc}{section}{7. Referencias}
 \begingroup\raggedright
 \begin{thebibliography}{99}
 \bibitem[Barabási(2016)]{barabasi2016} Barabási, A.-L. (2016). \emph{Network science}. Cambridge University Press. \url{https://networksciencebook.com/}
