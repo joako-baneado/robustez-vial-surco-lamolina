@@ -1,0 +1,2 @@
+# Entorno analítico exacto de la entrega; Python 3.11
+-r requirements.lock.txt
