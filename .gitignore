@@ -14,3 +14,27 @@ data/cache/
 *.aux
 *.out
 *.synctex.gz
+
+# Material auxiliar local de preparacion y exportacion
+/presentation/
+/paper/
+/evidence/
+/Articulo_LaTeX.zip
+/GUION_EXPOSICION.md
+/Guion_Completo_10min.txt
+/INVENTARIO_ENTREGA.csv
+/LEEME_ENTREGA.md
+/PLAN_IMPLEMENTACION.md
+/REFERENCIAS_VERIFICADAS.md
+/REVISION_RUBRICA.md
+/archive_queries.py
+/execute_notebook.py
+/export_final_delivery.py
+/make_notebook.py
+/package_delivery.py
+/prepare_powerpoint_data.py
+/prepare_presentation.py
+/probe_overpass.py
+/render_pdf.py
+/render_presentation.py
+/src/vial/recover_tp.py

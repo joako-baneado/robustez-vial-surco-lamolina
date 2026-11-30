@@ -1,3 +1,0 @@
-﻿Compilador: XeLaTeX (TinyTeX), tres pasadas (-interaction=nonstopmode -halt-on-error)
-Salida PDF: Articulo_Robustez_Vial.pdf (1776816 bytes)
-Sin advertencias Underfull, Overfull ni referencias indefinidas en main.log.
