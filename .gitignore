@@ -2,6 +2,7 @@
 /*
 !/.gitignore
 !/.gitattributes
+!/README.md
 !/.github/
 !/.streamlit/
 !/src/
@@ -58,3 +59,6 @@ data/cache/
 /render_pdf.py
 /render_presentation.py
 /src/vial/recover_tp.py
+
+# Exportador local del articulo, ajeno al analisis de redes
+/src/vial/report.py

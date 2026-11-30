@@ -112,7 +112,6 @@ with st.sidebar:
     st.caption('Datos OSM · extracción 28 de noviembre de 2026')
     st.divider()
     pdf=ROOT/'Articulo_Robustez_Vial.pdf'
-    if not pdf.exists():pdf=ROOT/'paper'/'main.pdf'
     if pdf.exists():st.download_button('Descargar artículo PDF',pdf.read_bytes(),file_name='Articulo_Robustez_Vial.pdf',mime='application/pdf',width='stretch')
     st.download_button('Descargar curvas CSV',(RESULTS/'curves_summary.csv').read_bytes(),file_name='curvas_robustez.csv',mime='text/csv',width='stretch')
     st.caption('© OpenStreetMap contributors · ODbL')
