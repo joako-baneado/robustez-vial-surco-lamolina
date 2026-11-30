@@ -1,3 +1,23 @@
+# Versionar unicamente codigo, notebooks, datos, resultados y configuracion
+/*
+!/.gitignore
+!/.gitattributes
+!/.github/
+!/.streamlit/
+!/src/
+!/tests/
+!/data/
+!/results/
+!/*.py
+!/*.ipynb
+!/*.ps1
+!/*.sh
+!/*.js
+!/*.ts
+!/*.mjs
+!/pyproject.toml
+!/requirements*.txt
+
 .venv/
 node_modules/
 .jupyter/
